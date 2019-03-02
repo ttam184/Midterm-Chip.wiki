@@ -1,8 +1,8 @@
-Ethernet Shield:
+## Ethernet Shield:
 
-[Video 1](https://www.youtube.com/watch?v=vcOE2XAQHzY)
+[Video: Part 1](https://www.youtube.com/watch?v=vcOE2XAQHzY)
 
-[Video 2](https://www.youtube.com/watch?v=jgKPmjQtJG4)
+[Video: Part 2](https://www.youtube.com/watch?v=jgKPmjQtJG4)
 
 -Two part video that explained how to have an Arduino host a telnet server and receive commands from users who connected to that server
 
@@ -12,7 +12,7 @@ Ethernet Shield:
 
 -Warning, these videos are about an hour long and pretty compact. It'll take much more than an hour to watch since you'll need to constantly pause and rewind.
 
-RF24 Transceiver Chip:
+## RF24 Transceiver Chip:
 
 [Web-page](https://medium.com/@benjamindavidfraser/arduino-nrf24l01-communications-947e1acb33fb)
 
