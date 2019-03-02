@@ -32,7 +32,7 @@ Note: These tutorials are for how you set up the non-coding portion of the proje
 
 
 
-# Transmitter Arduino and Receiver Arduino(RF24 Chips):
+## Transmitter Arduino and Receiver Arduino(RF24 Chips):
 
 1. Use Male/Female wires to attach the transceiver chip to the Arduino as shown below.
 
@@ -44,7 +44,7 @@ Note: These tutorials are for how you set up the non-coding portion of the proje
 3. Import the RF24 library from my repository or from the repository at this link: https://github.com/nRF24/RF24
 
 
-# Connecting the Server Arduino and Transmitter Arduino:
+## Connecting the Server Arduino and Transmitter Arduino:
 
 Due to the overlapping digital input and output pins on the Arduino Ethernet Shield and the RF24 Transceiver Chips, they can’t be hooked up to the same Arduino. However, any of the open digital pins can be used to send a high or low signal between the Arduinos. They can just simply be plugged in from port to port. For example, digital pin 5 on the Server Arduino can be wired straight into digital pin 5 on the Transmitter Arduino. For this project, I only had 2 commands: “on” and “off,” so I only needed one wire because it could send a high or low signal depending on which command was being sent. However, if you wanted more commands, you could simply increase the amount of wires. It sounds inefficient, but if you had 4 wires, you could use them like a 4 bit decoder. This would allow you to have 16 different commands due to the different high and low combinations being sent between Arduinos.
 
