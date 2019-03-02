@@ -4,7 +4,7 @@
 
 [Video: Part 2](https://www.youtube.com/watch?v=jgKPmjQtJG4)
 
--Two part video that explained how to have an Arduino host a telnet server and receive commands from users who connected to that server
+-Two part video that explains how to have an Arduino host a telnet server and receive commands from users who connect to that server
 
 -The code that was broken down and explained in these videos was used as a basis for how the Arduino receives online commands
 
