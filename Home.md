@@ -1,4 +1,4 @@
-Welcome to the wiki for the Arduino Network Midterm Chip Project.
+### Welcome to the wiki for the Arduino Network Midterm Chip Project.
 
 The Arduino Network Project utilizes both the Arduino Ethernet Shield and RF24 Transceiver chips to create a system of Arduinos that can be controlled from any computer with internet access. 
 
