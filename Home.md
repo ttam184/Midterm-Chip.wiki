@@ -10,6 +10,6 @@ The Arduino network is comprised of two main systems: a sending system and a rec
 
 Check out my [references page!](https://github.com/ttam184/Midterm-Chip/wiki/References) If you're planning on making a similar project, I highly recommend checking out my references page, it contains a great source both the Arduino Ethernet Shield and RF24 Transceiver Chip.
 
-Want to recreate my project? You can find all of my commented code in the repository [here](https://github.com/ttam184/Midterm-Chip) and a step by step guide on how to set up the non-coding portion of the project [here](https://github.com/ttam184/Midterm-Chip/wiki/Tutorial-Set-Up-Guide).
+Want to recreate my project? You can find all of my commented code in the repository [here](https://github.com/ttam184/Midterm-Chip) and a step by step guide on how to set up the non-coding portion of the project [here](https://github.com/ttam184/Midterm-Chip/wiki/Set-Up-Guide).
 
 Want to see my demo in action? You can check it out on [YouTube!](https://www.youtube.com/watch?v=PVqK51qtP1c&feature=youtu.be)
