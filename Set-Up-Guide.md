@@ -38,7 +38,7 @@ Note: These tutorials are for how you set up the non-coding portion of the proje
 
 ![](https://cdn-images-1.medium.com/max/800/1*W76FE0DxVTVXGGC4mw-xvg.png)
 
-[Link to Web-page with image](https://medium.com/@benjamindavidfraser/arduino-nrf24l01-communications-947e1acb33fb)
+[Link to Web-page Hosting the Image](https://medium.com/@benjamindavidfraser/arduino-nrf24l01-communications-947e1acb33fb)
 
 2. Remember that if you cheaped out on the transceiver chips, you’ll need to place a 100 mf capacitor across the ground and 3.3 volts. This means that you’ll need to use a breadboard as well since you’ll need to put the ground and 3.3 volts into the board to be able to place the capacitor across them.
 3. Import the RF24 library from my repository or from the repository at this link: https://github.com/nRF24/RF24
